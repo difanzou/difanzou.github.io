@@ -420,6 +420,14 @@ International Conference on Machine Learning (**ICML**), 2018\
 
 ## Preprint
 
+* VALG: An Agentic System for ML Theory Research\
+Dechen Zhang, Xuan Tang, Xinxiang Yin, Xingwu Chen, Jian Qian, **Difan Zou**\
+\[[Arxiv](https://arxiv.org/pdf/2608.13060)\]
+
+* Mismatch Matters: On-Policy Distillation Beyond Token Agreement\
+Zichao Yu, Chengzhi Yu, Shengze Xu, Yujin Han, Bingqing Jiang, Xu Wang, **Difan Zou**\
+\[[Arxiv](https://arxiv.org/pdf/2608.09836)\]
+
 * FreeStyle: Free Control of Style-Content Dual-Reference Generation from Community LoRA Mining\
 Jinghong Lan, Wei Cheng, Yunuo Chen, Ziqi Ye, Peng Xing, Yixiao Fang, Rui Wang, Yufeng Yang, Xuanyang Zhang, Xianfang Zeng, **Difan Zou**, Gang Yu, Chi Zhang\
 \[[Arxiv](https://arxiv.org/pdf/2606.20506)\]
@@ -595,7 +603,6 @@ IEEE Photonics Journal, 2016\
 Weihao Liu, **Difan Zou**, Zhengyuan Xu\
 OSA Journal of the Optical Society of America A, 2015\
 \[[Paper](https://opg.optica.org/josaa/abstract.cfm?uri=josaa-32-3-486)\]
-
 
 
 
