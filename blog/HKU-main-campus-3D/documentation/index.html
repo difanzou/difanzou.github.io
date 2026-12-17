@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Credit, licensing and source notes for HKU 3D Map — Main Campus.">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Reuse and attribution · HKU 3D Map</title>
+  <style>
+    :root { color-scheme: light; --paper:#f8f7f2; --ink:#202c28; --body:#36443f; --muted:#66716b; --line:#d6d8ce; --link:#80462f; --wash:#eeeee6; --page:min(1120px,100% - 48px); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:24px; }
+    body { margin:0; background:var(--paper); color:var(--body); font:16px/1.72 'Avenir Next',Avenir,'Segoe UI',sans-serif; }
+    a { color:var(--link); text-underline-offset:3px; }
+    a:hover { text-decoration-thickness:2px; }
+    .top { width:var(--page); min-height:60px; margin:auto; display:flex; align-items:center; justify-content:space-between; gap:18px; border-bottom:1px solid var(--line); font-size:.9rem; }
+    .brand { color:var(--ink); text-decoration:none; font-weight:650; }
+    .brand span { color:var(--link); padding:0 .3rem; }
+    .top-actions { display:flex; align-items:center; gap:20px; }
+    .top-actions a { color:var(--ink); text-decoration:none; }
+    .languages { display:flex; gap:8px; }
+    .languages button { border:0; padding:7px 4px; background:transparent; color:var(--muted); font:inherit; cursor:pointer; }
+    .languages button[aria-pressed="true"] { color:var(--ink); text-decoration:underline; text-underline-offset:5px; }
+    .wrap { width:var(--page); margin:auto; }
+    .hero { padding:clamp(42px,8vw,88px) 0 36px; border-bottom:1px solid var(--line); }
+    .eyebrow { margin:0 0 10px; color:var(--link); font-size:.75rem; font-weight:700; letter-spacing:.15em; text-transform:uppercase; }
+    h1,h2,h3 { color:var(--ink); font-family:Georgia,'Times New Roman',serif; font-weight:500; line-height:1.25; text-wrap:balance; }
+    h1 { max-width:800px; margin:0; font-size:clamp(2.4rem,6vw,4.6rem); letter-spacing:-.035em; }
+    .intro { max-width:690px; margin:18px 0 0; color:var(--muted); font-size:1.08rem; }
+    .layout { display:grid; grid-template-columns:minmax(0,1fr) 220px; gap:clamp(36px,8vw,100px); padding:42px 0 72px; align-items:start; }
+    .content { min-width:0; }
+    .content section { padding:0 0 38px; margin:0 0 38px; border-bottom:1px solid var(--line); scroll-margin-top:24px; }
+    .content section:last-child { margin-bottom:0; }
+    h2 { margin:0 0 14px; font-size:clamp(1.55rem,3vw,2rem); }
+    h3 { margin:26px 0 8px; font-size:1.2rem; }
+    p { margin:0 0 14px; }
+    .credit-card { margin:24px 0; padding:22px 24px; border-left:3px solid var(--link); background:var(--wash); color:var(--ink); font-family:Georgia,'Times New Roman',serif; font-size:1.08rem; line-height:1.65; }
+    .credit-card p:last-child { margin:0; }
+    .bib { overflow:auto; padding:18px 20px; background:#293a32; color:#f5f2eb; font: .9rem/1.65 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .notice { padding:17px 20px; background:var(--wash); border:1px solid var(--line); }
+    .notice p:last-child { margin-bottom:0; }
+    .downloads { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .downloads a { display:inline-block; padding:8px 12px; border:1px solid var(--line); color:var(--ink); font-size:.88rem; text-decoration:none; }
+    .downloads a:hover { border-color:var(--link); }
+    .toc { position:sticky; top:24px; padding-left:18px; border-left:1px solid var(--line); }
+    .toc strong { display:block; margin-bottom:10px; color:var(--ink); font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; }
+    .toc a { display:block; padding:5px 0; color:var(--muted); font-size:.9rem; text-decoration:none; }
+    .toc a:hover { color:var(--link); }
+    .footer { display:flex; justify-content:space-between; gap:16px; padding:20px 0 30px; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; }
+    .footer a { color:var(--ink); }
+    [hidden] { display:none !important; }
+    @media(max-width:760px) { :root { --page:min(100% - 36px,620px); } .layout { grid-template-columns:1fr; gap:28px; padding-top:30px; } .toc { position:static; order:-1; padding:0 0 16px; border-left:0; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:4px 16px; } .toc strong { flex-basis:100%; } .toc a { padding:2px 0; } .top-actions { gap:12px; } }
+    @media(max-width:420px) { .top { min-height:54px; } .top-actions { gap:8px; font-size:.8rem; } .brand { font-size:.82rem; } .credit-card { padding:17px 18px; } }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="../">Difan Zou <span>/</span> HKU Field Notes</a>
+    <nav class="top-actions" aria-label="Page actions">
+      <a href="https://github.com/knowzou/HKU-3D-MAP-MainCampus" target="_blank" rel="noreferrer">Project repository ↗</a>
+      <div class="languages" role="group" aria-label="Language / 语言">
+        <button type="button" data-doc-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-doc-lang="zh" aria-pressed="false">中文</button>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="translation" id="doc-en" lang="en">
+      <header class="hero">
+        <p class="eyebrow">HKU 3D Map · Main Campus</p>
+        <h1>Reuse, credit and source notes</h1>
+        <p class="intro">A practical guide to crediting this project and understanding the different rights that apply to its original model work, source data and other materials.</p>
+      </header>
+      <div class="layout">
+        <article class="content">
+          <section id="credit-en">
+            <h2>Credit and citation</h2>
+            <p>Please credit the creator when reusing or adapting the project’s model assets. If you modify an asset, describe the changes and keep the relevant source notices.</p>
+            <div class="credit-card"><p>HKU 3D Map — Main Campus by Difan Zou. <a href="https://github.com/knowzou/HKU-3D-MAP-MainCampus">Project repository</a>. Original project contributions are licensed under CC BY 4.0 where applicable. Changes: [describe changes]. Third-party data and materials remain subject to their own terms; see the <a href="#third-party-en">source notes</a>.</p></div>
+            <h3>Academic citation</h3>
+            <p>For academic or technical work, cite the project repository:</p>
+            <pre class="bib"><code>@software{zou_hku_3d_map_main_campus,
+  author  = {Difan Zou},
+  title   = {HKU 3D Map — Main Campus},
+  url     = {https://github.com/knowzou/HKU-3D-MAP-MainCampus},
+  version = {1.0.0},
+  date    = {2026-12-16}
+}</code></pre>
+          </section>
+          <section id="license-en">
+            <h2>Model license</h2>
+            <p>The project authors offer their original geometry and edits under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International license (CC BY 4.0)</a>, only to the extent they control those rights.</p>
+            <div class="notice"><p><strong>The complete scene contains mixed-source material.</strong> Government spatial data, third-party materials, photographs, names and marks are not relicensed by this project. Check the applicable upstream terms before reusing or redistributing any component.</p></div>
+            <p>When redistributing an adapted model, retain source and attribution notices and identify your changes. Do not redistribute reference photographs unless you have separately confirmed permission.</p>
+            <p><a href="../LICENSE-MODEL.md" download>Download the original model license (Markdown) ↧</a></p>
+          </section>
+          <section id="third-party-en">
+            <h2>Third-party sources and notices</h2>
+            <h3>Hong Kong Government spatial data</h3>
+            <p>The campus model uses three-dimensional spatial data, terrain and related map products from the Lands Department and Common Spatial Data Infrastructure (CSDI). The project adds manual geometry, corrections, organization, materials, scene layout and camera work.</p>
+            <p>When redistributing a model that includes this source, preserve the required attribution and review the <a href="https://portal.csdi.gov.hk/csdi-webpage/doc/TNC">current CSDI terms</a>.</p>
+            <div class="credit-card"><p>Contains or is derived from data from the Common Spatial Data Infrastructure (CSDI) Portal, including 3D spatial data provided by the Lands Department, Government of the Hong Kong Special Administrative Region. Further model geometry and edits by Difan Zou and HKU 3D Map contributors. No endorsement by the Government of the Hong Kong Special Administrative Region is implied.</p></div>
+            <p>Source references: <a href="https://www.landsd.gov.hk/en/survey-mapping/mapping/3d-mapping.html">Lands Department 3D Mapping</a> · <a href="https://tools.csdi.gov.hk/csdi-webpage/apidoc/3d-spatial-data-api">CSDI 3D Spatial Data API</a> · <a href="https://data.gov.hk/">Hong Kong open data portal</a>.</p>
+            <h3>Poly Haven</h3>
+            <p>Some general-purpose materials and vegetation assets use Poly Haven content, which is distributed under CC0. Check the record for the specific asset when reusing an individual texture or model. This does not make the campus scene as a whole CC0. <a href="https://polyhaven.com/license">Poly Haven license</a>.</p>
+            <h3>Photographs</h3>
+            <p>Reference photographs are not included in this package. The source index records provenance for research and further modeling; it does not grant permission to download, reuse or redistribute the photographs.</p>
+            <h3>Names and affiliation</h3>
+            <p>“HKU” and University of Hong Kong names and marks belong to their respective owners. This is an independent community-made project and is not affiliated with or endorsed by The University of Hong Kong or the Government of the Hong Kong Special Administrative Region. It is not a surveying product.</p>
+            <p><a href="../NOTICE.md" download>Download the full source notice (Markdown) ↧</a></p>
+          </section>
+          <section id="assets-en">
+            <h2>Original project files</h2>
+            <p>The repository contains the full project README and a file-by-file summary of known asset sources and terms.</p>
+            <div class="downloads">
+              <a href="../README.md" download>README.md ↧</a>
+              <a href="../ASSET-LICENSES.csv" download>Asset license index · CSV ↧</a>
+              <a href="https://github.com/knowzou/HKU-3D-MAP-MainCampus" target="_blank" rel="noreferrer">Browse the repository ↗</a>
+            </div>
+          </section>
+        </article>
+        <nav class="toc" aria-label="On this page"><strong>On this page</strong><a href="#credit-en">Credit and citation</a><a href="#license-en">Model license</a><a href="#third-party-en">Third-party sources</a><a href="#assets-en">Project files</a></nav>
+      </div>
+      <footer class="footer"><a href="../">← Back to the campus story</a><span>HKU 3D Map · Main Campus</span></footer>
+    </div>
+    <div class="translation" id="doc-zh" lang="zh-Hans" hidden>
+      <header class="hero">
+        <p class="eyebrow">HKU 3D Map · Main Campus</p>
+        <h1>转载、署名与来源说明</h1>
+        <p class="intro">了解如何为本项目署名，以及原创模型、上游数据和其他素材分别适用什么条款。</p>
+      </header>
+      <div class="layout">
+        <article class="content">
+          <section id="credit-zh">
+            <h2>署名与引用</h2>
+            <p>转载或改编本项目的模型资产时，请注明作者。若对资产作了修改，请说明修改内容，并保留相关来源声明。</p>
+            <div class="credit-card"><p>HKU 3D Map — Main Campus，作者 Difan Zou。<a href="https://github.com/knowzou/HKU-3D-MAP-MainCampus">项目仓库</a>。在作者拥有相应权利的范围内，项目原创内容采用 CC BY 4.0。修改内容：[说明修改内容]。第三方数据和素材仍适用各自条款，请参阅<a href="#third-party-zh">来源说明</a>。</p></div>
+            <h3>学术引用</h3>
+            <p>学术或技术工作可按以下格式引用项目仓库：</p>
+            <pre class="bib"><code>@software{zou_hku_3d_map_main_campus,
+  author  = {Difan Zou},
+  title   = {HKU 3D Map — Main Campus},
+  url     = {https://github.com/knowzou/HKU-3D-MAP-MainCampus},
+  version = {1.0.0},
+  date    = {2026-12-16}
+}</code></pre>
+          </section>
+          <section id="license-zh">
+            <h2>模型许可</h2>
+            <p>在项目作者拥有相应权利的范围内，原创几何模型和编辑内容采用 <a href="https://creativecommons.org/licenses/by/4.0/">知识共享署名 4.0 国际许可协议（CC BY 4.0）</a>。</p>
+            <div class="notice"><p><strong>完整场景包含不同来源的素材。</strong>本项目不会替政府空间数据、第三方素材、照片、名称或标志重新授权。转载或再分发某项内容前，请确认其上游条款。</p></div>
+            <p>再分发改编模型时，请保留来源与署名声明，并标出修改内容。未经单独确认授权，请勿再分发参考照片。</p>
+            <p><a href="../LICENSE-MODEL.md" download>下载原始模型许可文件（Markdown）↧</a></p>
+          </section>
+          <section id="third-party-zh">
+            <h2>第三方来源与声明</h2>
+            <h3>香港政府空间数据</h3>
+            <p>校园模型使用香港特别行政区政府地政总署及 Common Spatial Data Infrastructure（CSDI）提供的三维空间数据、地形和相关地图产品。项目另外制作了手工模型、修正、场景编排、材质和镜头设计。</p>
+            <p>再分发包含此类数据的模型时，请保留要求的署名，并查阅<a href="https://portal.csdi.gov.hk/csdi-webpage/doc/TNC">最新 CSDI 使用条款</a>。</p>
+            <div class="credit-card"><p>本作品包含或衍生自香港特别行政区政府地政总署通过 CSDI Portal 提供的三维空间数据。其他模型几何与编辑由 Difan Zou 及 HKU 3D Map 贡献者完成。本作品不代表香港特别行政区政府的认可或背书。</p></div>
+            <p>来源链接：<a href="https://www.landsd.gov.hk/en/survey-mapping/mapping/3d-mapping.html">地政总署三维测绘</a> · <a href="https://tools.csdi.gov.hk/csdi-webpage/apidoc/3d-spatial-data-api">CSDI 三维空间数据 API</a> · <a href="https://data.gov.hk/">香港开放数据平台</a>。</p>
+            <h3>Poly Haven</h3>
+            <p>部分通用材质和植被资产使用 Poly Haven 内容，适用 CC0。转载单独的贴图或模型时，请查阅对应资产记录。这不代表整个校园场景均采用 CC0。<a href="https://polyhaven.com/license">Poly Haven 许可</a>。</p>
+            <h3>照片</h3>
+            <p>本页面不包含参考照片。来源索引记录了用于研究和建模的照片出处，但不代表获得下载、使用或再分发这些照片的许可。</p>
+            <h3>名称与隶属关系</h3>
+            <p>“HKU”及香港大学的名称和标志归其各自权利人所有。本项目由社区独立制作，与香港大学及香港特别行政区政府无隶属关系，也未获其认可或背书。本项目不用于测绘。</p>
+            <p><a href="../NOTICE.md" download>下载完整来源声明（Markdown）↧</a></p>
+          </section>
+          <section id="assets-zh">
+            <h2>项目原始文件</h2>
+            <p>仓库包含完整项目说明，以及已知素材来源与许可条款的逐项索引。</p>
+            <div class="downloads">
+              <a href="../README.md" download>README.md ↧</a>
+              <a href="../ASSET-LICENSES.csv" download>素材许可索引 · CSV ↧</a>
+              <a href="https://github.com/knowzou/HKU-3D-MAP-MainCampus" target="_blank" rel="noreferrer">浏览项目仓库 ↗</a>
+            </div>
+          </section>
+        </article>
+        <nav class="toc" aria-label="本页目录"><strong>本页目录</strong><a href="#credit-zh">署名与引用</a><a href="#license-zh">模型许可</a><a href="#third-party-zh">第三方来源</a><a href="#assets-zh">项目文件</a></nav>
+      </div>
+      <footer class="footer"><a href="../">← 返回校园项目文章</a><span>HKU 3D Map · Main Campus</span></footer>
+    </div>
+  </main>
+  <script>
+    const languageButtons = document.querySelectorAll('[data-doc-lang]');
+    const translations = { en: document.getElementById('doc-en'), zh: document.getElementById('doc-zh') };
+    languageButtons.forEach(button => button.addEventListener('click', () => {
+      const selected = button.dataset.docLang;
+      Object.entries(translations).forEach(([language, section]) => { section.hidden = language !== selected; });
+      languageButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      document.documentElement.lang = selected === 'zh' ? 'zh-Hans' : 'en';
+      document.title = selected === 'zh' ? '转载与来源说明 · HKU 3D Map' : 'Reuse and attribution · HKU 3D Map';
+    }));
+  </script>
+</body>
+</html>
