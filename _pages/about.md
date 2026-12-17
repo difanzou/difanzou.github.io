@@ -18,6 +18,8 @@ News
 ----
 
 <ul class="news-list">
+  <li><time datetime="2026-11">November 2026</time><p>We launched <a href="https://agenticivil.com/civilcadbench/">CivilCADBench</a>, a benchmark for multimodal models on real civil engineering drawing sets.</p></li>
+  <li><time datetime="2026-08">August 2026</time><p>We launched <a href="https://openmltheory.com/">OpenMLTheory</a>, an open research initiative on AI and machine learning theory.</p></li>
   <li><time datetime="2026-07">July 2026</time><p>Our paper on <a href="https://arxiv.org/pdf/2505.22391">Physics-Informed Distillation of Diffusion Models for PDE-Constrained Generation</a> was accepted to the ICML 2026 FoGen Workshop as an oral presentation and received the Best Paper Runner-Up Award.</p></li>
   <li><time datetime="2026-05">May 2026</time><p>One paper is accepted to COLT 2026.</p></li>
   <li><time datetime="2026-04">April 2026</time><p>Five papers are accepted to ICML 2026.</p></li>

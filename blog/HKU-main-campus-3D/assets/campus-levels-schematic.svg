@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" role="img" aria-labelledby="title desc">
+  <title id="title">Conceptual section through HKU's sloping campus</title>
+  <desc id="desc">An illustrative hillside section shows campus buildings stepping down the slope, with an upper University Street walkway, a lower route, and a connecting escalator. It is not to scale.</desc>
+  <rect width="1200" height="510" fill="#e8ece3"/>
+  <path d="M0 300 C180 260 290 285 420 312 S650 350 790 375 S1000 410 1200 435 L1200 510 L0 510Z" fill="#c1c9b7"/>
+  <path d="M0 300 C180 260 290 285 420 312 S650 350 790 375 S1000 410 1200 435" fill="none" stroke="#617568" stroke-width="4"/>
+  <g fill="#f7f4ec" stroke="#52665b" stroke-width="3">
+    <path d="M90 188h175v102H90zM115 145h130v43H115z"/>
+    <path d="M330 224h198v91H330zM356 181h150v43H356z"/>
+    <path d="M600 273h192v107H600zM630 229h130v44H630z"/>
+    <path d="M864 323h215v107H864zM895 281h152v42H895z"/>
+  </g>
+  <g fill="#9a4e38">
+    <path d="M90 188h175v12H90zM330 224h198v12H330zM600 273h192v12H600zM864 323h215v12H864z"/>
+  </g>
+  <g fill="none" stroke="#344f45" stroke-width="11" stroke-linecap="square">
+    <path d="M110 335L1075 445"/>
+    <path d="M140 405L1040 478"/>
+  </g>
+  <g stroke="#f5f2eb" stroke-width="3" opacity=".9">
+    <path d="M220 347v-17M300 356v-17M380 365v-17M460 374v-17M540 383v-17M620 392v-17M700 401v-17M780 410v-17M860 419v-17M940 428v-17"/>
+  </g>
+  <path d="M540 351 627 441" fill="none" stroke="#a84f37" stroke-width="8" stroke-dasharray="8 8"/>
+  <g font-family="Arial,sans-serif" fill="#263a32">
+    <text x="65" y="65" font-size="14" letter-spacing="3">CAMPUS SECTION · CONCEPTUAL, NOT TO SCALE</text>
+    <text x="80" y="328" font-size="18" font-weight="700">UPPER UNIVERSITY STREET</text>
+    <text x="80" y="451" font-size="18" font-weight="700">LOWER ROUTE</text>
+    <text x="575" y="407" font-size="14" fill="#8f452f" transform="rotate(46 575 407)">ESCALATOR / LEVEL CHANGE</text>
+  </g>
+  <g fill="#6a796d" opacity=".75">
+    <circle cx="302" cy="298" r="21"/><circle cx="564" cy="337" r="20"/><circle cx="812" cy="380" r="23"/><circle cx="1122" cy="420" r="18"/>
+  </g>
+</svg>

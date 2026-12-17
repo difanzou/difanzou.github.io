@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">From campus evidence to an explorable 3D campus</title>
+  <desc id="desc">A connected five-part workflow: map and photo evidence, aligned terrain, modeled buildings, connected routes, and rendered scenes.</desc>
+  <rect width="1200" height="260" fill="#f5f2eb"/>
+  <g fill="none" stroke="#c5b9a8" stroke-width="2">
+    <path d="M120 106H1080"/>
+    <path d="m330 98 12 8-12 8M570 98l12 8-12 8M810 98l12 8-12 8M1050 98l12 8-12 8"/>
+  </g>
+  <g fill="#a84f37" stroke="#f5f2eb" stroke-width="7">
+    <circle cx="120" cy="106" r="11"/><circle cx="360" cy="106" r="11"/><circle cx="600" cy="106" r="11"/><circle cx="840" cy="106" r="11"/><circle cx="1080" cy="106" r="11"/>
+  </g>
+  <g font-family="Georgia,serif" fill="#202d28" text-anchor="middle">
+    <text x="120" y="157" font-size="22">Read the place</text>
+    <text x="360" y="157" font-size="22">Set the ground</text>
+    <text x="600" y="157" font-size="22">Shape the campus</text>
+    <text x="840" y="157" font-size="22">Connect its levels</text>
+    <text x="1080" y="157" font-size="22">Move through it</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#69736b" text-anchor="middle">
+    <text x="120" y="185"><tspan x="120">Maps · photographs</tspan><tspan x="120" dy="19">building records</tspan></text>
+    <text x="360" y="185"><tspan x="360">Coordinates</tspan><tspan x="360" dy="19">terrain · elevations</tspan></text>
+    <text x="600" y="185"><tspan x="600">Building massing</tspan><tspan x="600" dy="19">facades · details</tspan></text>
+    <text x="840" y="185"><tspan x="840">Streets · stairs</tspan><tspan x="840" dy="19">bridges · escalators</tspan></text>
+    <text x="1080" y="185"><tspan x="1080">Camera paths</tspan><tspan x="1080" dy="19">renders · web view</tspan></text>
+  </g>
+</svg>

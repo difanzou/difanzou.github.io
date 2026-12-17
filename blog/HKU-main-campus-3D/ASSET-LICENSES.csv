@@ -1,0 +1,5 @@
+asset,format,source_or_rightsholder,license_or_terms,notes
+Campus overview,BLEND and GLB,Difan Zou and HKU 3D Map contributors; source geometry documented in metadata,CC BY 4.0 for original contributions; upstream terms remain applicable,Lightweight overview model
+HKU main campus,BLEND and GLB,Lands Department / CSDI plus Difan Zou and HKU 3D Map contributors; Poly Haven assets in some materials,Mixed source; see NOTICE.md and upstream terms,Embedded textures; no reference photographs distributed separately
+University Street,BLEND and GLB,Lands Department / CSDI plus Difan Zou and HKU 3D Map contributors; Poly Haven assets in some materials,Mixed source; see NOTICE.md and upstream terms,Embedded textures; GLB exported from the Blender scene
+Reference photo metadata,CSV,Photographs by their respective rights holders,No photo license granted by this repository,Source metadata only; no image files included
