@@ -10,6 +10,51 @@ classes: page--publications
 
 <p class="publication-key">\* indicates equal contribution.</p>
 
+* Understanding the Weight Averaging Mechanism in LLM Training for Post-Training Quantization\
+Hanzhang Wang, Tianqi Shen, Zonglin Liu, Junze He, **Difan Zou**, Ziye Ma\
+International Conference on Learning Representations (**ICLR**), 2027\
+\[[OpenReview PDF](https://openreview.net/pdf?id=10703)]
+
+* SkillRubric: Co-Evolving Actor Guidance and Evaluator Rubrics for Multimodal Agents\
+Bingqing Jiang, Guoxi Zhang, Jasper Wang, Auric Wang, Bingning Wang, Tianyi Lin, Zichao Yu, Yujin Han, Ziye Ma, **Difan Zou**\
+International Conference on Learning Representations (**ICLR**), 2027\
+\[[OpenReview PDF](https://openreview.net/pdf?id=13195)]
+
+* From Static to Dynamic: Motion-Refined On-Policy Distillation from Image to Video Diffusion Models\
+Bingqing Jiang, Li Luo, Zichao Yu, Yujin Han, Zhaolong Su, **Difan Zou**\
+International Conference on Learning Representations (**ICLR**), 2027\
+\[[OpenReview PDF](https://openreview.net/pdf?id=17178)]
+
+* Understanding On-Policy Distillation: A Mechanistic Interpretability Perspective via Sparse Crosscoders\
+Zichao Yu, Qianshuo Ye, Xu Wang, **Difan Zou**\
+International Conference on Learning Representations (**ICLR**), 2027\
+\[[OpenReview PDF](https://openreview.net/pdf?id=53615)]
+
+* On the Optimality of Adam under Heavy-Tailed Noise\
+Dingzhi Yu, Xiang Li, Luo Luo, Lijun Zhang, **Difan Zou**\
+International Conference on Learning Representations (**ICLR**), 2027\
+\[[OpenReview PDF](https://openreview.net/pdf?id=59091)]
+
+* Toward Native Multimodal Modeling: A Roadmap\
+Siyu An, Junru Lu, Junnan Dong, Qiufeng Wang, Yinghui Li, Weizhi Fei, Zichao Yu, Zheng Yuan, Biao Liu, Haopeng Wang, Renzhao Liang, Yixuan Yang, Yunhang Shen, Bo Ke, Keyu Chen, Linhao Luo, **Difan Zou**, Xiao Huang, Di Yin, Ruizhi Qiao, Xing Sun\
+Findings of the Conference on Empirical Methods in Natural Language Processing (**EMNLP Findings**), 2026\
+\[[OpenReview PDF](https://openreview.net/pdf?id=851)] \[[Arxiv](https://arxiv.org/pdf/2605.25343)]
+
+* Enhancing SAE-based Steering via Neighbor Integrated Feature Selection\
+Yutian Liu, Xu Wang, **Difan Zou**\
+Findings of the Conference on Empirical Methods in Natural Language Processing (**EMNLP Findings**), 2026\
+\[[OpenReview PDF](https://openreview.net/pdf?id=9466)]
+
+* On the Memorization of Consistency Distillation for Diffusion Models\
+Bingqing Jiang, **Difan Zou**\
+Conference on Neural Information Processing Systems (**NeurIPS**), 2026 (Poster)\
+\[[OpenReview PDF](https://openreview.net/pdf?id=11233)] \[[Arxiv](https://arxiv.org/pdf/2604.23552)]
+
+* Learning with Synthetic Data via SGD in High-Dimensional Linear Regression\
+Jichu Li, **Difan Zou**\
+Conference on Neural Information Processing Systems (**NeurIPS**), 2026 (Poster)\
+\[[OpenReview PDF](https://openreview.net/pdf?id=13954)]
+
 * Almost Linear Convergence under Minimal Score Assumptions: Quantized Transition Diffusion\
 Xunpeng Huang, Yingyu Lin, Lijing Kuang, Hanze Dong, **Difan Zou**, Yian Ma, Tong Zhang\
 Annual Conference on Learning Theory (**COLT**), 2026 \
@@ -432,10 +477,6 @@ Zichao Yu, Chengzhi Yu, Shengze Xu, Yujin Han, Bingqing Jiang, Xu Wang, **Difan 
 Jinghong Lan, Wei Cheng, Yunuo Chen, Ziqi Ye, Peng Xing, Yixiao Fang, Rui Wang, Yufeng Yang, Xuanyang Zhang, Xianfang Zeng, **Difan Zou**, Gang Yu, Chi Zhang\
 \[[Arxiv](https://arxiv.org/pdf/2606.20506)\]
 
-* Toward Native Multimodal Modeling: A Roadmap\
-Siyu An, Junru Lu, Junnan Dong, Qiufeng Wang, Yinghui Li, Weizhi Fei, Zichao Yu, Zheng Yuan, Biao Liu, Haopeng Wang, Renzhao Liang, Yixuan Yang, Yunhang Shen, Bo Ke, Keyu Chen, Linhao Luo, **Difan Zou**, Xiao Huang, Di Yin, Ruizhi Qiao, Xing Sun\
-\[[Arxiv](https://arxiv.org/pdf/2605.25343)\]
-
 * MSAVBench: Towards Comprehensive and Reliable Evaluation of Multi-Shot Audio-Video Generation\
 Yujie Wei, Yujin Han, Zhekai Chen, Yongming Li, Kaixun Jiang, Zhihang Liu, Quanhao Li, Zhiwu Qing, Xiang Wang, Zhen Xing, Ruihang Chu, Lingyi Hong, Yefei He, Junjie Zhou, Junqiu Yu, Yang Shi, **Difan Zou**, Kai Zhu, Shiwei Zhang, Yingya Zhang, Yu Liu, Xihui Liu, Hongming Shan\
 \[[Arxiv](https://arxiv.org/pdf/2605.20183)\]
@@ -455,10 +496,6 @@ Bingqing Jiang, **Difan Zou**\
 * AesRM: Improving Video Aesthetics with Expert-Level Feedback\
 Yujin Han, Yujie Wei, Yefei He, Xinyu Liu, Tianle Li, Zichao Yu, Andi Han, Shiwei Zhang, Tingyu Weng, **Difan Zou**\
 \[[Arxiv](https://arxiv.org/pdf/2604.28078)\]
-
-* On the Memorization of Consistency Distillation for Diffusion Models\
-Bingqing Jiang, **Difan Zou**\
-\[[Arxiv](https://arxiv.org/pdf/2604.23552)\]
 
 * A Mechanism Study of Delayed Loss Spikes in Batch-Normalized Linear Models\
 Peifeng Gao, Wenyi Fang, Yang Zheng, **Difan Zou**\
